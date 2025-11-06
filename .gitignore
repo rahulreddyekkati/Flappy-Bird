@@ -1,0 +1,32 @@
+# Unity-specific files
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# MemoryCaptures can be huge
+/[Mm]emoryCaptures/
+
+# Various IDEs
+.idea/
+.vscode/
+*.sln
+*.suo
+*.unityproj
+*.csproj
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.userprefs
+
+# Unity3D generated meta files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Mac specific
+.DS_Store
